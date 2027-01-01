@@ -1,4 +1,4 @@
-generator: 6.0.1
+generator: ca997892e7c4e19a2551cea7d92a667ac11f3ea0
 terminal_source: usb_fs_cdc
 software_timer:
   priority: 2
@@ -13,7 +13,6 @@ I2C:
   i2c1:
     buffer_size: 32
     dma_section: ''
-    dma_enable_min_size: 3
 USART:
   usart1:
     tx_buffer_size: 128
